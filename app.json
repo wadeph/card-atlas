@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "CardAtlas",
+    "slug": "card-atlas",
+    "version": "0.1.0",
+    "scheme": "cardatlas",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "android": {
+      "package": "com.cardatlas.mobile",
+      "allowBackup": false,
+      "predictiveBackGestureEnabled": true
+    },
+    "ios": {
+      "bundleIdentifier": "com.cardatlas.mobile",
+      "supportsTablet": true,
+      "config": {
+        "usesNonExemptEncryption": true
+      }
+    },
+    "plugins": [
+      [
+        "expo-sqlite",
+        {
+          "useSQLCipher": true,
+          "enableFTS": true
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow CardAtlas to import card photos you select.",
+          "cameraPermission": "Allow CardAtlas to photograph your business cards.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Allow CardAtlas to add a contact you choose to your address book."
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow Face ID to unlock CardAtlas."
+        }
+      ],
+      "expo-notifications",
+      "expo-calendar",
+      [
+        "expo-dev-client",
+        {
+          "launchMode": "most-recent"
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow CardAtlas to record meetings after all participants consent.",
+          "enableBackgroundRecording": false
+        }
+      ]
+    ],
+    "icon": "./assets/icon.png"
+  }
+}

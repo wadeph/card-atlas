@@ -1,0 +1,61 @@
+{
+  "name": "card-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.ts",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts src/exchange/*.test.ts src/scan/*.test.ts src/data/backup.test.ts",
+    "expo:check": "expo install --check",
+    "build:android:bundle": "expo export --platform android",
+    "build:ios:bundle": "expo export --platform ios",
+    "postinstall": "node scripts/fix-android-toolchain.cjs"
+  },
+  "dependencies": {
+    "@e965/xlsx": "0.20.3",
+    "@expo/vector-icons": "^15.0.2",
+    "@noble/hashes": "2.5.0",
+    "@react-native-community/netinfo": "12.0.1",
+    "@supabase/supabase-js": "2.120.0",
+    "expo": "56.0.24",
+    "expo-asset": "~56.0.25",
+    "expo-audio": "~56.0.13",
+    "expo-calendar": "~56.0.10",
+    "expo-contacts": "~56.0.14",
+    "expo-crypto": "~56.0.5",
+    "expo-dev-client": "~56.0.28",
+    "expo-document-picker": "~56.0.4",
+    "expo-file-system": "~56.0.11",
+    "expo-font": "~56.0.7",
+    "expo-image-picker": "~56.0.25",
+    "expo-linking": "~56.0.19",
+    "expo-local-authentication": "~56.0.5",
+    "expo-notifications": "~56.0.26",
+    "expo-secure-store": "~56.0.4",
+    "expo-sharing": "~56.0.27",
+    "expo-sqlite": "~56.0.6",
+    "expo-system-ui": "~56.0.5",
+    "expo-web-browser": "~56.0.6",
+    "react": "19.2.3",
+    "react-native": "0.85.3",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-url-polyfill": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "~19.2.0",
+    "tsx": "^4.20.0",
+    "typescript": "~6.0.3"
+  },
+  "overrides": {
+    "zod": "4.6.6",
+    "minimatch": "11.0.10",
+    "glob": "15.0.2"
+  }
+}
