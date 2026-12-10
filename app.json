@@ -2,7 +2,7 @@
   "expo": {
     "name": "CardAtlas",
     "slug": "card-atlas",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "scheme": "cardatlas",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
@@ -12,6 +12,11 @@
     ],
     "android": {
       "package": "com.cardatlas.mobile",
+      "versionCode": 2,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon-foreground.png",
+        "backgroundColor": "#143E35"
+      },
       "allowBackup": false,
       "predictiveBackGestureEnabled": true
     },
